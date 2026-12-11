@@ -2,19 +2,17 @@
 <html>
     <head>
         <meta charset="UTF-8">
-        <title>Suma dos numeros Formulario</title>
-        <link rel="stylesheet" href="estilos.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formulario suma AJAX</title>
         <script src="funciones.js"></script>
+        <link rel="stylesheet" href="estilos.css">
     </head>
     <body>
-        <center>
-            <h1>Suma de dos numeros</h1>
+        <form onsubmit="return sumar();">
             <input id="num1" name="num1">
-            <br>
             <input id="num2" name="num2">
-            <br>
-            <button onclick="sumar();">Calcular suma</button>
-            <section id="resul" class="resultado"></section>
-        </center>
+            <input type="submit" value="Calcular suma">
+        </form>
+        <section id="resul" class="resultado"></section>
     </body>
 </html>
